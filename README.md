@@ -33,6 +33,8 @@ All five versions share 13 numbered sections. The Chinese version is authoritati
 
 ## 🤖 交给 AI 怎么用？
 
-> 读取 https://raw.githubusercontent.com/pkl1024/PanMa/main/docs/zh-CN.md 内的内容，并按其中规则回答。
+```text
+读取 https://raw.githubusercontent.com/pkl1024/PanMa/main/docs/zh-CN.md 内的内容，并按其中规则回答。
+```
 
 📚 **版本 / Version 1.0** · 🗓️ **2026-11-26**
